@@ -1,0 +1,34 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare publish directory
+        run: |
+          mkdir -p publish
+          # Copia os arquivos públicos para a pasta de publicação.
+          # Ajuste os nomes se você tiver mais arquivos/pastas.
+          cp -R index.html styles.css script.js images publish || true
+          touch publish/.nojekyll
+
+      - name: Upload artifact for GitHub Pages
+        uses: actions/upload-pages-artifact@v1
+        with:
+          path: ./publish
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v1
