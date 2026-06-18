@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextOra Dev — Sistemas Inteligentes para Negócios Locais</title>
+  <meta name="description" content="A NextOra Dev cria apps, sistemas e automações para restaurantes, petshops, barbearias e negócios locais que precisam vender mais, organizar melhor e crescer com tecnologia.">
+  <meta name="keywords" content="sistemas para negócios, app restaurante, app petshop, app barbearia, automação comercial, NextOra Dev, SaaS negócios locais">
+  <meta name="author" content="NextOra Dev">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="NextOra Dev — Sistemas Inteligentes para Negócios Locais">
+  <meta property="og:description" content="Apps, sistemas e automações para restaurantes, petshops, barbearias e negócios locais.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Background Orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-orb bg-orb-4"></div>
+    <div class="bg-orb bg-orb-5"></div>
+  </div>
+
+  <!-- Particle Network Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Background particles (fallback) -->
+  <div class="bg-particles" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">N</div>
+        <span>NextOra Dev</span>
+      </a>
+
+      <nav class="nav" id="main-nav">
+        <a href="#inicio">Início</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#apps">Apps</a>
+        <a href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20NextOra%20Dev" target="_blank" class="nav-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </nav>
+
+      <a href="https://wa.me/55SEUNUMERO?text=gostaria%20de%20ver%20sobre%20quais%20apps%20voce%20tem%2C%20o%20meu%20ramo%20%C3%A9%3A" target="_blank" class="header-cta" id="header-cta-btn">
+        Ver app para meu ramo
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <img src="images/hero-bg.png" alt="" class="hero-bg-image" loading="eager">
+    <div class="hero-grid" aria-hidden="true"></div>
+    
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Content -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse"></span>
+            Apps de impacto, automações e sistemas sob medida
+          </div>
+
+          <h1 class="hero-title reveal">
+            Sistemas inteligentes para negócios que querem parar de
+            <span class="highlight highlight-red">perder dinheiro</span>
+            no controle manual.
+          </h1>
+
+          <p class="hero-subtitle">
+            A NextOra Dev cria apps, sistemas e automações para restaurantes, petshops, barbearias e negócios locais que precisam vender mais, organizar melhor e crescer com tecnologia.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://wa.me/55SEUNUMERO?text=gostaria%20de%20ver%20sobre%20quais%20apps%20voce%20tem%2C%20o%20meu%20ramo%20%C3%A9%3A" target="_blank" class="btn-primary" id="hero-cta-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              Ver quais apps servem para meu negócio
+            </a>
+
+            <div class="hero-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Atendimento direto comigo, José, fundador da NextOra Dev.
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo -->
+        <div class="hero-image-wrapper">
+          <div class="hero-photo-container">
+            <div class="hero-photo-glow"></div>
+            <div class="hero-photo-frame"></div>
+            <img src="images/jose-foto.png" alt="José, fundador da NextOra Dev" class="hero-photo" data-parallax="0.2">
+
+            <!-- Floating cards -->
+            <div class="floating-card floating-card-1">
+              <div class="fc-icon">📱</div>
+              <div>
+                <div>Apps sob medida</div>
+              </div>
+            </div>
+
+            <div class="floating-card floating-card-2">
+              <div class="fc-icon">🤖</div>
+              <div>
+                <div>IA integrada</div>
+              </div>
+            </div>
+
+            <div class="floating-card floating-card-3">
+              <div class="fc-icon">📊</div>
+              <div>
+                <div>Relatórios inteligentes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPACT SECTION ===== -->
+  <section class="impact-section section" id="impacto">
+    <div class="section-grid-bg"></div>
+    <div class="section-glow-line"></div>
+    <div class="container">
+      <div class="impact-header reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          Atenção
+        </div>
+        <h2 class="impact-title reveal">
+          Seu negócio pode estar <span class="red-underline">perdendo dinheiro</span> sem perceber.
+        </h2>
+      </div>
+
+      <div class="problems-grid stagger-children reveal">
+        <div class="problem-card">
+          <div class="problem-icon">📝</div>
+          <span class="problem-text">Pedidos esquecidos.</span>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">📦</div>
+          <span class="problem-text">Estoque desorganizado.</span>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">💸</div>
+          <span class="problem-text">Fiado sem controle.</span>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">👋</div>
+          <span class="problem-text">Clientes que não voltam.</span>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">🎯</div>
+          <span class="problem-text">Compras feitas no chute.</span>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">⚠️</div>
+          <span class="problem-text">Sistemas que prometem muito e entregam pouco.</span>
+        </div>
+      </div>
+
+      <div class="impact-message reveal-scale">
+        <p><strong>A NextOra Dev nasceu para resolver exatamente esse tipo de problema.</strong></p>
+        <p>Não criamos apenas telas bonitas.<br>Criamos sistemas que ajudam <strong>negócios reais</strong> a funcionarem melhor todos os dias.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services-section section" id="solucoes">
+    <div class="section-grid-bg"></div>
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          O que fazemos
+        </div>
+        <h2 class="section-title reveal">Apps e sistemas para <span class="gradient-text">negócios locais</span></h2>
+      </div>
+
+      <div class="services-grid stagger-children reveal">
+        <div class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Desenvolvimento de apps e sistemas</h3>
+          <p>Criamos soluções digitais sob medida para controlar vendas, clientes, estoque, pedidos, agenda, financeiro e operação.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Soluções SaaS</h3>
+          <p>Sistemas prontos para segmentos específicos, com painel administrativo, relatórios, automações e inteligência artificial.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🤖</div>
+          <h3>Automações inteligentes</h3>
+          <p>Automatizamos tarefas repetitivas, mensagens, resgate de clientes, relatórios, alertas e processos internos.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚀</div>
+          <h3>Produtos digitais</h3>
+          <p>Transformamos problemas reais de empresas em produtos digitais funcionais, modernos e escaláveis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APPS SECTION ===== -->
+  <section class="apps-section section" id="apps">
+    <div class="section-glow-line"></div>
+    <div class="container">
+      <div class="reveal" style="text-align: center;">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          Nossos Apps
+        </div>
+        <h2 class="section-title reveal">Conheça nossas <span class="gradient-text">soluções</span></h2>
+      </div>
+
+      <div class="app-showcase">
+        <!-- ZapFome -->
+        <div class="app-item zapfome reveal-left">
+          <div class="app-info">
+            <span class="app-tag">🍔 Restaurantes & Delivery</span>
+            <h3>ZapFome</h3>
+            <p>Sistema completo para restaurantes, marmitarias, lanchonetes e delivery. Com o ZapFome, o negócio consegue controlar pedidos, caixa, estoque, fiado, clientes, entregas, compras e relatórios em um só lugar.</p>
+            <p>O sistema usa inteligência artificial para ajudar a resgatar clientes, organizar fiados, prever compras e evitar que falte produto em estoque.</p>
+            <p>Ideal para quem cansou de perder pedido no WhatsApp, errar fechamento de caixa ou comprar mercadoria sem controle.</p>
+          </div>
+          <div class="app-image-wrapper" data-parallax="0.1">
+            <img src="images/zapfome.png" alt="ZapFome - Sistema para restaurantes" loading="lazy">
+          </div>
+        </div>
+
+        <!-- PetMaster -->
+        <div class="app-item petmaster reveal-right">
+          <div class="app-info">
+            <span class="app-tag">🐾 Petshops & Banho e Tosa</span>
+            <h3>PetMaster</h3>
+            <p>Sistema de gestão para petshops, banho e tosa e lojas de produtos pet. O PetMaster foi criado para resolver problemas que muitos sistemas comuns não entregam bem: controle de clientes, pets, serviços, produtos, agenda, vendas e financeiro de forma simples e bonita.</p>
+            <p>Com ele, o petshop consegue atender melhor, vender mais e ter uma visão clara do negócio.</p>
+          </div>
+          <div class="app-image-wrapper" data-parallax="0.1">
+            <img src="images/petmaster.png" alt="PetMaster - Sistema para petshops" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Barbershop -->
+        <div class="app-item barbershop reveal-left">
+          <div class="app-info">
+            <span class="app-tag">💈 Barbearias</span>
+            <h3>App para Barbearias</h3>
+            <p>Sistema para barbearias modernas controlarem agenda, clientes, barbeiros, comissões, serviços, vendas e atendimento.</p>
+            <p>O app ajuda o dono a saber quem atendeu, quanto vendeu, quanto cada barbeiro tem a receber e quais clientes precisam voltar.</p>
+            <p>Ideal para barbearias que querem sair do caderno, evitar horários perdidos e profissionalizar o atendimento.</p>
+          </div>
+          <div class="app-image-wrapper" data-parallax="0.1">
+            <img src="images/barbershop.png" alt="App para Barbearias" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Custom -->
+        <div class="app-item custom reveal-right">
+          <div class="app-info">
+            <span class="app-tag">🔧 Sob Medida</span>
+            <h3>Sistemas personalizados</h3>
+            <p>Também criamos soluções sob medida para empresas que possuem uma dor específica e precisam de um sistema próprio.</p>
+            <p>Se o seu negócio tem um problema repetitivo, manual ou desorganizado, existe uma grande chance de ele virar um app.</p>
+          </div>
+          <div class="app-image-wrapper" data-parallax="0.1">
+            <img src="images/custom-systems.png" alt="Sistemas personalizados" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section section" id="sobre">
+    <div class="section-grid-bg"></div>
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-photo-wrapper reveal-rotate">
+          <div class="about-photo-bg"></div>
+          <img src="images/jose-foto.png" alt="José, fundador da NextOra Dev" class="about-photo" data-parallax="-0.05">
+        </div>
+
+        <div class="about-content reveal-right">
+          <div class="section-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Sobre nós
+          </div>
+          <h2 class="reveal">De um problema real nasceu uma <span class="gradient-text">empresa de tecnologia.</span></h2>
+
+          <div class="stagger-children reveal">
+            <p class="about-text">
+              Meu nome é <span class="about-highlight">José</span>, sou de Torres-RS, tenho 19 anos e trabalho na área da tecnologia.
+            </p>
+            <p class="about-text">
+              Minha vontade de resolver problemas nasceu cedo. Aos 15 anos, abri um restaurante junto com meu pai e minha vó. Desde lá, vivemos na prática as dores que muitos negócios locais enfrentam todos os dias.
+            </p>
+            <p class="about-text">
+              Tínhamos problemas com estoque, fiado, pedidos, compras, organização e perda de clientes por falta de controle e capacidade operacional.
+            </p>
+            <p class="about-text">
+              O passo mais importante parecia simples: contratar um sistema. Mas depois de testar diferentes sistemas, percebemos que muitos não entregavam a qualidade, a flexibilidade e a solução real que o nosso negócio precisava.
+            </p>
+            <p class="about-text">
+              Foi aí que decidi criar o <span class="about-highlight">ZapFome</span>. Ele foi meu segundo projeto, mas o primeiro a se tornar um app funcional de verdade. Hoje, o ZapFome funciona muito bem na operação, utilizando inteligência artificial para ajudar no controle de clientes, fiados, estoque, compras e vendas.
+            </p>
+            <p class="about-text">
+              Depois vieram outras soluções, como o <span class="about-highlight">PetMaster</span> para petshops e o <span class="about-highlight">sistema para barbearias</span>. Cada app nasceu da mesma ideia: entender a dor real de um negócio e criar uma solução que realmente funcione no dia a dia.
+            </p>
+          </div>
+
+          <div class="about-mission reveal-scale">
+            <p>A NextOra Dev existe para <span class="gradient-text">transformar problemas reais em sistemas digitais com impacto real.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE SECTION ===== -->
+  <section class="why-section section" id="por-que">
+    <div class="section-glow-line"></div>
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Por que a NextOra Dev?
+        </div>
+        <h2 class="section-title reveal">Porque nossos sistemas nascem de <span class="gradient-text">dores reais.</span></h2>
+      </div>
+
+      <div class="why-content stagger-children reveal">
+        <p>A maioria dos sistemas tenta servir para todo mundo e acaba não resolvendo bem o problema de ninguém.</p>
+        <p>Na NextOra Dev, o caminho é diferente.</p>
+        <p>Antes de criar uma solução, entendemos a rotina, os erros, as perdas e as dificuldades do negócio. Depois, transformamos isso em tecnologia simples, bonita e funcional.</p>
+
+        <div class="why-highlight-box">
+          <p>"O objetivo não é fazer o cliente trocar de sistema todo ano. O objetivo é entregar tudo que ele precisa para não ter motivo para sair."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR WHO SECTION ===== -->
+  <section class="for-who-section section" id="para-quem">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Para quem é
+        </div>
+        <h2 class="section-title reveal">A NextOra Dev é para negócios que querem:</h2>
+      </div>
+
+      <div class="for-who-grid stagger-children reveal">
+        <div class="for-who-item">
+          <div class="for-who-icon">📋</div>
+          <p>Organizar pedidos, clientes e financeiro.</p>
+        </div>
+        <div class="for-who-item">
+          <div class="for-who-icon">📦</div>
+          <p>Controlar estoque e compras com mais precisão.</p>
+        </div>
+        <div class="for-who-item">
+          <div class="for-who-icon">🛡️</div>
+          <p>Evitar perdas, esquecimentos e retrabalho.</p>
+        </div>
+        <div class="for-who-item">
+          <div class="for-who-icon">🤖</div>
+          <p>Automatizar atendimento e mensagens.</p>
+        </div>
+        <div class="for-who-item">
+          <div class="for-who-icon">📊</div>
+          <p>Ter relatórios claros para tomar decisões.</p>
+        </div>
+        <div class="for-who-item">
+          <div class="for-who-icon">⭐</div>
+          <p>Passar mais confiança e profissionalismo.</p>
+        </div>
+        <div class="for-who-item">
+          <div class="for-who-icon">🚀</div>
+          <p>Crescer com tecnologia de verdade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / CONVERSION SECTION ===== -->
+  <section class="cta-section section" id="contato">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Fale conosco
+        </div>
+        <h2 class="section-title">Quer saber qual app combina com o <span class="gradient-text">seu ramo?</span></h2>
+        <p>Me chama no WhatsApp e me diga qual é o seu tipo de negócio. Eu vou te mostrar quais soluções da NextOra Dev podem ajudar sua empresa a vender mais, se organizar melhor e parar de perder dinheiro com processos manuais.</p>
+
+        <a href="https://wa.me/55SEUNUMERO?text=gostaria%20de%20ver%20sobre%20quais%20apps%20voce%20tem%2C%20o%20meu%20ramo%20%C3%A9%3A" target="_blank" class="btn-cta-large" id="cta-whatsapp-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Quero ver o app para meu ramo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AUTHORITY QUOTE ===== -->
+  <section class="authority-section section">
+    <div class="container">
+      <div class="authority-quote reveal">
+        <blockquote>
+          <em>"Inovação não é sobre tecnologia.<br>É sobre <span class="gradient-text">impacto.</span>"</em>
+        </blockquote>
+        <p>E impacto, para nós, é quando um negócio vende melhor, controla melhor e cresce com mais segurança.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section section" id="faq">
+    <div class="container">
+      <div class="reveal" style="text-align: center;">
+        <div class="section-label" style="margin: 0 auto 20px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          FAQ
+        </div>
+        <h2 class="section-title">Perguntas <span class="gradient-text">frequentes</span></h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal" data-delay="0">
+          <button class="faq-question" id="faq-q1">
+            A NextOra Dev faz sistema sob medida?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim. Além dos apps próprios, também podemos criar soluções personalizadas para empresas que possuem uma necessidade específica.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal" data-delay="80">
+          <button class="faq-question" id="faq-q2">
+            Vocês atendem somente Torres-RS?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Não. A NextOra Dev nasceu em Torres-RS, mas pode atender negócios de qualquer cidade.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal" data-delay="160">
+          <button class="faq-question" id="faq-q3">
+            O sistema funciona para pequenos negócios?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim. Nossos apps são pensados justamente para negócios locais que querem sair da bagunça e crescer com controle.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal" data-delay="240">
+          <button class="faq-question" id="faq-q4">
+            Preciso entender de tecnologia para usar?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Não. A ideia dos nossos sistemas é serem simples, visuais e fáceis de usar no dia a dia.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal" data-delay="320">
+          <button class="faq-question" id="faq-q5">
+            Como começo?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Clique no botão do WhatsApp, envie seu ramo de atuação e vamos entender qual solução faz mais sentido para o seu negócio.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="final-cta" id="final">
+    <div class="container">
+      <div class="final-cta-inner reveal">
+        <h2>Seu negócio já tem <span class="gradient-text">problemas suficientes.</span></h2>
+        <p class="subtitle">O sistema não pode ser mais um deles.</p>
+        <p>Fale direto com a NextOra Dev e descubra qual app pode transformar a operação da sua empresa.</p>
+
+        <a href="https://wa.me/55SEUNUMERO?text=gostaria%20de%20ver%20sobre%20quais%20apps%20voce%20tem%2C%20o%20meu%20ramo%20%C3%A9%3A" target="_blank" class="btn-cta-large" id="final-cta-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chamar no WhatsApp agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 <a href="#">NextOra Dev</a>. Todos os direitos reservados. Feito com 💙 em Torres-RS.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/55SEUNUMERO?text=gostaria%20de%20ver%20sobre%20quais%20apps%20voce%20tem%2C%20o%20meu%20ramo%20%C3%A9%3A" target="_blank" class="whatsapp-float" id="whatsapp-float" aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
